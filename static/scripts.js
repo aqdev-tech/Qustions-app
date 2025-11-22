@@ -318,7 +318,7 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 showError(data.error || 'Failed to get next question.');
             }
-        } catch (error)_ {
+        } catch (error) {
             showError('Network error. Please try again.');
         }
     };
